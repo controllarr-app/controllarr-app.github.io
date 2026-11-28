@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Controllarr: Homelab Dashboard</title>
+  <meta name="description" content="A local-only dashboard and remote control for your self-hosted media server.">
+  <style>
+    :root {
+      --bg: #0E0D0B;
+      --panel: #16151A;
+      --text: #C7CEDB;
+      --muted: #8A93A3;
+      --line: #2A2A32;
+      --accent: #E8ECF2;
+      --amber: #F59E0B;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F7F7F8; --panel: #FFFFFF; --text: #1C1D22;
+        --muted: #5C6472; --line: #DDDDE2; --accent: #101216; --amber: #8A5A00;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+    h1 { font-size: 30px; line-height: 1.2; letter-spacing: -0.02em; color: var(--accent); margin: 0 0 8px; }
+    h2 { font-size: 18px; line-height: 1.3; color: var(--accent); margin: 36px 0 10px; padding-top: 16px; border-top: 1px solid var(--line); }
+    p, li { margin: 0 0 12px; }
+    ul { padding-left: 20px; }
+    .lead { color: var(--muted); font-size: 17px; margin-bottom: 28px; }
+    .tagline { color: var(--amber); font-weight: 600; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 24px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--accent); font-weight: 600; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="tagline">Homelab Dashboard</p>
+  <h1>Controllarr: Homelab Dashboard</h1>
+  <p class="lead">A calm iPhone dashboard for the media server you run yourself.</p>
+  <p>Controllarr shows what is online, what needs attention and what is downloading across Jellyfin, Radarr, Sonarr, Prowlarr, qBittorrent and many other self-hosted services, and lets you search, add and control them. It connects straight from your phone to your own server over your LAN or Tailscale. There is no backend, no account, no analytics and no tracking.</p>
+  <ul>
+    <li><a href="support.html">Support and FAQ</a></li>
+    <li><a href="privacy-policy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms of use</a></li>
+  </ul>
+
+</main>
+</body>
+</html>
